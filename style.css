@@ -1,0 +1,131 @@
+body {
+    background-color: #0b1b2b;
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 1rem 0;
+    overflow-y: auto;
+}
+
+.container {
+    max-width: 1100px;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.card {
+    background-color: #0f2a44;
+    border: none;
+    margin-bottom: 0.6rem;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+    border-radius: 10px;
+    transition: transform 0.18s;
+}
+
+.card:hover {
+    transform: translateY(-1px);
+}
+
+.card-body {
+    color: white;
+    padding: 1rem;
+}
+
+.form-control {
+    background-color: #021627;
+    border: 2px solid #07b6d8;
+    color: white;
+    padding: 0.45rem;
+    font-size: 0.95rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    background-color: #021627;
+    border-color: #07b6d8;
+    color: white;
+    box-shadow: 0 0 0 0.25rem rgba(7, 182, 216, 0.25);
+}
+
+.form-label {
+    color: #07b6d8;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.35rem;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #07b6d8;
+}
+
+h3.text-muted {
+    font-size: 1rem;
+    letter-spacing: 0.6px;
+    margin-bottom: 1rem;
+}
+
+h5 {
+    color: #07b6d8;
+    font-weight: 600;
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    margin: 0.35rem 0;
+}
+
+.btn-primary {
+    background-color: #07b6d8;
+    border: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary:hover {
+    background-color: #069dbf;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(7, 182, 216, 0.3);
+}
+
+.table {
+    color: white;
+}
+
+.table th {
+    color: #07b6d8;
+}
+
+.alert-info {
+    background-color: #021627;
+    border-color: #07b6d8;
+    color: white;
+}
+
+/* Animaciones personalizadas */
+.animate__animated {
+    animation-duration: 0.5s;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0.5rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    .card {
+        margin-bottom: 1rem;
+    }
+}

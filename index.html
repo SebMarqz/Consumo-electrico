@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Consumo Eléctrico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header class="text-center my-4">
+            <h1>⚡ Consumo Eléctrico (La APP de melo)</h1>
+            <h3 class="text-muted">CUENTAS CLARAS MANTIENEN LA AMISTAD</h3>
+        </header>
+
+        <div class="row">
+            <!-- Panel de entrada -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label for="factura" class="form-label">Monto total de la factura ($)</label>
+                            <input type="number" class="form-control" id="factura" step="0.01" min="0">
+                        </div>
+
+                        <div id="personas">
+                            <!-- Entradas dinámicas para personas -->
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-primary" onclick="calcular()">Calcular</button>
+                            <button class="btn btn-danger" onclick="limpiar()">Limpiar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel de resultados -->
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Resultados</h5>
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Usuario</th>
+                                        <th>Consumo (kW)</th>
+                                        <th>Porcentaje (%)</th>
+                                        <th>Monto ($)</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="resultados">
+                                </tbody>
+                            </table>
+                        </div>
+                        <div id="consumoTotal" class="alert alert-info mt-3" style="display: none;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
